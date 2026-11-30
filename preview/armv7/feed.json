@@ -1,9 +1,9 @@
 {
   "schema": 1,
   "channel": "preview",
-  "sequence": 14,
-  "issued": "2026-11-25T19:33:26Z",
-  "expires": "2026-12-25T19:33:26Z",
+  "sequence": 15,
+  "issued": "2026-11-30T16:02:26Z",
+  "expires": "2026-12-30T16:02:26Z",
   "index": {
     "path": "APKINDEX.tar.gz",
     "size": 1367,
